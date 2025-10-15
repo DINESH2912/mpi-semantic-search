@@ -1,0 +1,4 @@
+Python is a popular programming language for AI and ML.
+Kubernetes simplifies container orchestration in cloud systems.
+Distributed databases improve data consistency and scalability.
+GPU clusters accelerate model training and inference.

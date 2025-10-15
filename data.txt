@@ -1,0 +1,6 @@
+1,Artificial intelligence is transforming industries.
+2,Machine learning is a subset of AI.
+3,Deep learning models are used for image recognition.
+4,Parallel computing improves processing speed.
+5,Data science involves statistics and programming.
+6,AI and parallel processing work well together.
